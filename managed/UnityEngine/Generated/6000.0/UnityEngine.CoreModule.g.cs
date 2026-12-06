@@ -3095,12 +3095,6 @@ namespace UnityEngine.Rendering
         [global::Unbound.Stub] internal static void Internal_SetAllRenderPipelineSettingsDirty() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Rendering.GraphicsSettings.Internal_SetAllRenderPipelineSettingsDirty"); }
         public static global::UnityEngine.Camera.GateFitMode defaultGateFitMode { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Rendering.GraphicsSettings.defaultGateFitMode"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Rendering.GraphicsSettings.defaultGateFitMode"); } }
         public static global::UnityEngine.Rendering.VideoShadersIncludeMode videoShadersIncludeMode { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Rendering.GraphicsSettings.videoShadersIncludeMode"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Rendering.GraphicsSettings.videoShadersIncludeMode"); } }
-        public static global::UnityEngine.Rendering.LightProbeOutsideHullStrategy lightProbeOutsideHullStrategy { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Rendering.GraphicsSettings.lightProbeOutsideHullStrategy"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Rendering.GraphicsSettings.lightProbeOutsideHullStrategy"); } }
-    }
-    public enum LightProbeOutsideHullStrategy
-    {
-        kLightProbeSearchTetrahedralHull = 0,
-        kLightProbeUseAmbientProbe = 1,
     }
     [global::Unbound.Stub]
     public unsafe static partial class LoadStoreActionDebugModeSettings
