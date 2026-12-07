@@ -5195,23 +5195,13 @@ namespace UnityEditor
         public static int originalKeyboardControl { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPicker.originalKeyboardControl"); return default; } }
         public string currentPresetLibrary { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPicker.currentPresetLibrary"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPicker.currentPresetLibrary"); } }
     }
-    [global::Unbound.Stub]
-    internal unsafe partial class ColorPresetLibrary : global::UnityEditor.PresetLibrary
+    unsafe partial class ColorPresetLibrary
     {
         public const int kSwatchSize = 14;
         public const int kMiniSwatchSize = 8;
-        [global::Unbound.Stub] public override int Count() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.Count"); return default; }
-        [global::Unbound.Stub] public override object GetPreset(int index) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.GetPreset"); return default; }
-        [global::Unbound.Stub] public override void Add(object presetObject, string presetName) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.Add"); }
-        [global::Unbound.Stub] public override void Replace(int index, object newPresetObject) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.Replace"); }
-        [global::Unbound.Stub] public override void Remove(int index) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.Remove"); }
-        [global::Unbound.Stub] public override void Move(int index, int destIndex, bool insertAfterDestIndex) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.Move"); }
         [global::Unbound.Stub] public override void Draw(global::UnityEngine.Rect rect, int index) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.Draw"); }
         [global::Unbound.Stub] public override void Draw(global::UnityEngine.Rect rect, object presetObject) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.Draw"); }
-        [global::Unbound.Stub] public override string GetName(int index) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.GetName"); return default; }
-        [global::Unbound.Stub] public override void SetName(int index, string presetName) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.SetName"); }
         [global::Unbound.Stub] public void CreateDebugColors() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.CreateDebugColors"); }
-        [global::Unbound.Stub] public ColorPresetLibrary() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.ColorPresetLibrary.ctor"); }
     }
     [global::Unbound.Stub]
     internal unsafe partial class ColorPresetLibraryEditor : global::UnityEditor.Editor
@@ -15656,8 +15646,7 @@ namespace UnityEditor
         PreferencesFolder = 0,
         ProjectFolder = 1,
     }
-    [global::Unbound.Stub]
-    internal unsafe abstract partial class PresetLibrary : global::UnityEngine.ScriptableObject
+    unsafe partial class PresetLibrary
     {
         public abstract int Count();
         public abstract object GetPreset(int index);
@@ -15669,7 +15658,6 @@ namespace UnityEditor
         public abstract void Draw(global::UnityEngine.Rect rect, object presetObject);
         public abstract string GetName(int index);
         public abstract void SetName(int index, string name);
-        [global::Unbound.Stub] protected PresetLibrary() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.PresetLibrary.ctor"); }
     }
     [global::System.Serializable]
     [global::Unbound.Stub]
