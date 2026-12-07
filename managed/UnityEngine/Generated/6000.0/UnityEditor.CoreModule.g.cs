@@ -41198,18 +41198,8 @@ namespace UnityEditorInternal
     {
     }
     [global::Unbound.Stub]
-    public unsafe sealed partial class AssemblyDefinitionImporter : global::UnityEditor.AssetImporter
-    {
-        [global::Unbound.Stub] public AssemblyDefinitionImporter() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditorInternal.AssemblyDefinitionImporter.ctor"); }
-    }
-    [global::Unbound.Stub]
     public unsafe sealed partial class AssemblyDefinitionReferenceAsset : global::UnityEngine.TextAsset
     {
-    }
-    [global::Unbound.Stub]
-    public unsafe sealed partial class AssemblyDefinitionReferenceImporter : global::UnityEditor.AssetImporter
-    {
-        [global::Unbound.Stub] public AssemblyDefinitionReferenceImporter() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditorInternal.AssemblyDefinitionReferenceImporter.ctor"); }
     }
     [global::Unbound.Stub]
     internal unsafe partial class AssemblyStripper
