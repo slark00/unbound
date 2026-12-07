@@ -15648,16 +15648,8 @@ namespace UnityEditor
     }
     unsafe partial class PresetLibrary
     {
-        public abstract int Count();
-        public abstract object GetPreset(int index);
-        public abstract void Add(object presetObject, string presetName);
-        public abstract void Replace(int index, object newPresetObject);
-        public abstract void Remove(int index);
-        public abstract void Move(int index, int destIndex, bool insertAfterDestIndex);
-        public abstract void Draw(global::UnityEngine.Rect rect, int index);
-        public abstract void Draw(global::UnityEngine.Rect rect, object presetObject);
-        public abstract string GetName(int index);
-        public abstract void SetName(int index, string name);
+        [global::Unbound.Stub] public virtual void Draw(global::UnityEngine.Rect rect, int index) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.PresetLibrary.Draw"); }
+        [global::Unbound.Stub] public virtual void Draw(global::UnityEngine.Rect rect, object presetObject) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEditor.PresetLibrary.Draw"); }
     }
     [global::System.Serializable]
     [global::Unbound.Stub]
