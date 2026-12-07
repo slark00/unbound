@@ -38,6 +38,7 @@ namespace UnityEngine
     }
     unsafe partial class AudioSource
     {
+        [global::Unbound.Stub] internal float GetAudioRandomContainerRuntimeMeterValue() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.GetAudioRandomContainerRuntimeMeterValue"); return default; }
         [global::System.Obsolete("AudioSource.panLevel has been deprecated. Use AudioSource.spatialBlend instead (UnityUpgradable) -> spatialBlend")] public float panLevel { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.panLevel"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.panLevel"); } }
         [global::System.Obsolete("AudioSource.pan has been deprecated. Use AudioSource.panStereo instead (UnityUpgradable) -> panStereo")] public float pan { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.pan"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.pan"); } }
         [global::System.Obsolete("minVolume is not supported anymore. Use min-, maxDistance and rolloffMode instead.")] public float minVolume { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.minVolume"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.minVolume"); } }
