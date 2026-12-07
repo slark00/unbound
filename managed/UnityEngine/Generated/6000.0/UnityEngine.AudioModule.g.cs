@@ -17,12 +17,6 @@ namespace Unity.Audio
 }
 namespace UnityEngine
 {
-    [global::Unbound.Stub]
-    internal unsafe partial struct ActivePlayable
-    {
-        public global::UnityEngine.PlayableSettings settings { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.ActivePlayable.settings"); return default; } }
-        public global::UnityEngine.Playables.PlayableHandle clipPlayableHandle { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.ActivePlayable.clipPlayableHandle"); return default; } }
-    }
     unsafe partial class AudioReverbFilter
     {
         [global::System.Obsolete("Warning! roomRolloffFactor is no longer supported.")] public float roomRolloffFactor { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioReverbFilter.roomRolloffFactor"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioReverbFilter.roomRolloffFactor"); } }
@@ -44,12 +38,8 @@ namespace UnityEngine
     }
     unsafe partial class AudioSource
     {
-        [global::Unbound.Stub] internal void SkipToNextElementIfHasContainer() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.SkipToNextElementIfHasContainer"); }
-        [global::Unbound.Stub] internal float GetAudioRandomContainerRuntimeMeterValue() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.GetAudioRandomContainerRuntimeMeterValue"); return default; }
         [global::System.Obsolete("AudioSource.panLevel has been deprecated. Use AudioSource.spatialBlend instead (UnityUpgradable) -> spatialBlend")] public float panLevel { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.panLevel"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.panLevel"); } }
         [global::System.Obsolete("AudioSource.pan has been deprecated. Use AudioSource.panStereo instead (UnityUpgradable) -> panStereo")] public float pan { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.pan"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.pan"); } }
-        internal bool isContainerPlaying { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.isContainerPlaying"); return default; } }
-        internal global::UnityEngine.ActivePlayable[] containerActivePlayables { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.containerActivePlayables"); return global::System.Array.Empty<global::UnityEngine.ActivePlayable>(); } }
         [global::System.Obsolete("minVolume is not supported anymore. Use min-, maxDistance and rolloffMode instead.")] public float minVolume { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.minVolume"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.minVolume"); } }
         [global::System.Obsolete("maxVolume is not supported anymore. Use min-, maxDistance and rolloffMode instead.")] public float maxVolume { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.maxVolume"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.maxVolume"); } }
         [global::System.Obsolete("rolloffFactor is not supported anymore. Use min-, maxDistance and rolloffMode instead.")] public float rolloffFactor { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.rolloffFactor"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.AudioSource.rolloffFactor"); } }
@@ -67,15 +57,6 @@ namespace UnityEngine
         [global::System.Obsolete("MovieTexture is removed. Use VideoPlayer instead.")] public bool isReadyToPlay { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.MovieTexture.isReadyToPlay"); return default; } }
         [global::System.Obsolete("MovieTexture is removed. Use VideoPlayer instead.")] public float duration { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.MovieTexture.duration"); return default; } }
     }
-    [global::Unbound.Stub]
-    internal unsafe partial struct PlayableSettings
-    {
-        public global::UnityEngine.Audio.AudioContainerElement element { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.PlayableSettings.element"); return default; } }
-        public double scheduledTime { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.PlayableSettings.scheduledTime"); return default; } }
-        public float pitchOffset { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.PlayableSettings.pitchOffset"); return default; } }
-        public float volumeOffset { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.PlayableSettings.volumeOffset"); return default; } }
-        public double triggerTimeOffset { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.PlayableSettings.triggerTimeOffset"); return default; } }
-    }
     public enum WebCamFlags
     {
         FrontFacing = 1,
@@ -85,70 +66,10 @@ namespace UnityEngine
 namespace UnityEngine.Audio
 {
     [global::Unbound.Stub]
-    internal unsafe sealed partial class AudioContainerElement : global::UnityEngine.Object
-    {
-        [global::Unbound.Stub] internal AudioContainerElement() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioContainerElement.ctor"); }
-        internal global::UnityEngine.AudioClip audioClip { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioContainerElement.audioClip"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioContainerElement.audioClip"); } }
-        internal float volume { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioContainerElement.volume"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioContainerElement.volume"); } }
-        internal bool enabled { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioContainerElement.enabled"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioContainerElement.enabled"); } }
-    }
-    [global::Unbound.Stub]
     internal unsafe sealed partial class AudioManagerTestProxy
     {
         [global::Unbound.Stub] internal static bool ComputeAudibilityConsistency() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioManagerTestProxy.ComputeAudibilityConsistency"); return default; }
         [global::Unbound.Stub] public AudioManagerTestProxy() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioManagerTestProxy.ctor"); }
-    }
-    [global::Unbound.Stub]
-    internal unsafe sealed partial class AudioRandomContainer : global::UnityEngine.Audio.AudioResource
-    {
-        [global::Unbound.Stub] internal AudioRandomContainer() { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.ctor"); }
-        [global::Unbound.Stub] internal void NotifyObservers(global::UnityEngine.Audio.AudioRandomContainer.ChangeEventType eventType) { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.NotifyObservers"); }
-        internal float volume { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.volume"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.volume"); } }
-        internal global::UnityEngine.Vector2 volumeRandomizationRange { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.volumeRandomizationRange"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.volumeRandomizationRange"); } }
-        internal bool volumeRandomizationEnabled { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.volumeRandomizationEnabled"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.volumeRandomizationEnabled"); } }
-        internal float pitch { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.pitch"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.pitch"); } }
-        internal global::UnityEngine.Vector2 pitchRandomizationRange { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.pitchRandomizationRange"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.pitchRandomizationRange"); } }
-        internal bool pitchRandomizationEnabled { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.pitchRandomizationEnabled"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.pitchRandomizationEnabled"); } }
-        internal global::UnityEngine.Audio.AudioContainerElement[] elements { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.elements"); return global::System.Array.Empty<global::UnityEngine.Audio.AudioContainerElement>(); } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.elements"); } }
-        internal global::UnityEngine.Audio.AudioRandomContainerTriggerMode triggerMode { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.triggerMode"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.triggerMode"); } }
-        internal global::UnityEngine.Audio.AudioRandomContainerPlaybackMode playbackMode { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.playbackMode"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.playbackMode"); } }
-        internal int avoidRepeatingLast { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.avoidRepeatingLast"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.avoidRepeatingLast"); } }
-        internal global::UnityEngine.Audio.AudioRandomContainerAutomaticTriggerMode automaticTriggerMode { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.automaticTriggerMode"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.automaticTriggerMode"); } }
-        internal float automaticTriggerTime { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.automaticTriggerTime"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.automaticTriggerTime"); } }
-        internal global::UnityEngine.Vector2 automaticTriggerTimeRandomizationRange { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.automaticTriggerTimeRandomizationRange"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.automaticTriggerTimeRandomizationRange"); } }
-        internal bool automaticTriggerTimeRandomizationEnabled { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.automaticTriggerTimeRandomizationEnabled"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.automaticTriggerTimeRandomizationEnabled"); } }
-        internal global::UnityEngine.Audio.AudioRandomContainerLoopMode loopMode { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.loopMode"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.loopMode"); } }
-        internal int loopCount { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.loopCount"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.loopCount"); } }
-        internal global::UnityEngine.Vector2 loopCountRandomizationRange { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.loopCountRandomizationRange"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.loopCountRandomizationRange"); } }
-        internal bool loopCountRandomizationEnabled { [global::Unbound.Stub] get { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.loopCountRandomizationEnabled"); return default; } [global::Unbound.Stub] set { global::Unbound.Runtime.Stubs.NotImplemented("UnityEngine.Audio.AudioRandomContainer.loopCountRandomizationEnabled"); } }
-        internal enum ChangeEventType
-        {
-            Volume = 0,
-            Pitch = 1,
-            List = 2,
-        }
-    }
-    internal enum AudioRandomContainerAutomaticTriggerMode
-    {
-        Pulse = 0,
-        Offset = 1,
-    }
-    internal enum AudioRandomContainerLoopMode
-    {
-        Infinite = 0,
-        Clips = 1,
-        Cycles = 2,
-    }
-    internal enum AudioRandomContainerPlaybackMode
-    {
-        Sequential = 0,
-        Shuffle = 1,
-        Random = 2,
-    }
-    internal enum AudioRandomContainerTriggerMode
-    {
-        Manual = 0,
-        Automatic = 1,
     }
 }
 namespace UnityEngine.Experimental.Audio
